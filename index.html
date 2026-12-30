@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ôn Tập Ngữ Pháp Cơ Bản</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <button type="button" class="brand" id="btn-home" aria-label="Về trang tổng quan">
+        <span class="brand-title">Ôn Tập Ngữ Pháp</span>
+        <span class="brand-sub">4 chuyên đề theo tài liệu đã gửi</span>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Điều hướng chính">
+        <button type="button" class="nav-btn active" data-view="home">Tổng quan</button>
+        <button type="button" class="nav-btn" data-view="topic" data-topic="danh-tu-1">Danh từ 1</button>
+        <button type="button" class="nav-btn" data-view="topic" data-topic="danh-tu-2">Danh từ 2</button>
+        <button type="button" class="nav-btn" data-view="topic" data-topic="so-huu-cach">Sở hữu cách</button>
+        <button type="button" class="nav-btn" data-view="topic" data-topic="han-dinh-tu">Hạn định từ</button>
+        <button type="button" class="nav-btn" data-view="mixed-test">Kiểm tra tổng hợp</button>
+        <button type="button" class="nav-btn" data-view="comprehensive">Vận dụng toàn diện</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" id="app-root">
+    <!-- Rendered dynamically by app.js -->
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>Dữ liệu bám sát 4 chuyên đề đã cung cấp: Danh từ 1, Danh từ 2, Sở hữu cách, Hạn định từ.</span>
+      <span class="footer-note">Tiến độ tự động lưu trên trình duyệt này.</span>
+    </div>
+  </footer>
+
+  <!-- Data scripts (classic scripts so both file:// and GitHub Pages work without CORS/bundler) -->
+  <script>
+    window.GRAMMAR_DATA = {
+      theory: [],
+      vocab: {},
+      exercises: {},
+      comprehensive: []
+    };
+  </script>
+  <script src="data/theory.js"></script>
+  <script src="data/vocab.js"></script>
+  <script src="data/exercises-danh-tu-1.js"></script>
+  <script src="data/exercises-danh-tu-2.js"></script>
+  <script src="data/exercises-so-huu-cach.js"></script>
+  <script src="data/exercises-han-dinh-tu.js"></script>
+  <script src="data/comprehensive.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
